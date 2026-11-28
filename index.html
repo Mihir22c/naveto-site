@@ -4,14 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naveto: German grammar, explained in your language</title>
-<meta name="description" content="Naveto teaches German grammar from A1 to C2, and explains A1 to B1 in Hindi, Hinglish, Tamil, Gujarati, Marathi, Telugu, Malayalam, Bengali, Kannada or English. 145 lessons, spoken aloud, offline.">
+<meta name="description" content="Naveto teaches German grammar from A1 to C2, and explains A1 to B1 in Hindi, Hinglish, Tamil, Gujarati, Marathi, Telugu, Malayalam, Bengali, Kannada or English. 145 lessons, spoken aloud, offline. Free on iPhone and Android.">
 <meta name="theme-color" content="#FBF6EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Naveto: German grammar, explained in your language">
-<meta property="og:description" content="A1 to C2. Explained in Hindi, Hinglish, Tamil, Gujarati, Marathi, Telugu, Malayalam, Bengali, Kannada or English.">
+<meta property="og:description" content="A1 to C2. Explained in Hindi, Hinglish, Tamil, Gujarati, Marathi, Telugu, Malayalam, Bengali, Kannada or English. Free on iPhone and Android.">
 <meta property="og:image" content="https://naveto.mihirbavisi.com/img/drachin.png">
+<meta name="apple-itunes-app" content="app-id=6815395807">
 <link rel="icon" href="/img/naveto.png">
 <link rel="stylesheet" href="/site.css">
+<!-- Animations only once JavaScript runs: without it, everything is simply shown. -->
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
 
@@ -21,49 +24,79 @@
     <nav class="nav" aria-label="Site">
       <a class="wide" href="#why">How it teaches</a>
       <a href="#languages">Languages</a>
-      <a href="/feedback/">Feedback</a>
-      <a class="wide" href="/privacy/">Privacy policy</a>
+      <a class="wide" href="/feedback/">Feedback</a>
+      <a class="nav-get" href="#get" data-get>Get the app</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="hero">
+<!-- HERO: the promise, the install buttons, and the app showing what it does. -->
+<section class="hero" id="top">
+  <div class="glow" aria-hidden="true"></div>
   <div class="wrap">
-    <div>
-      <span class="pill">Free on the App Store and Google Play</span>
-      <h1>German grammar, explained in the language you think in.</h1>
-      <p class="lede">Naveto teaches German from A1 to C2. Every rule from A1 to B1 is
-      written to contrast German with Hindi, Hinglish, Tamil, Gujarati, Marathi, Telugu, Malayalam, Bengali, Kannada or English, and every German sentence is
-      spoken aloud, offline.</p>
-      <div class="cta">
-        <a class="btn" href="/join/">Get Naveto</a>
-        <a class="btn ghost" href="#why">See how it teaches</a>
+    <div class="hero-copy">
+      <span class="pill reveal"><i class="live"></i>Free on iPhone and Android · No ads</span>
+      <h1 class="reveal">German grammar, explained in <span class="swap" id="swap">your language</span>.</h1>
+      <p class="lede reveal">Every mistake is explained in Hindi, Hinglish, Tamil, Gujarati, Marathi, Telugu, Malayalam, Bengali, Kannada or English. 145 lessons from A1 to C2, every
+      sentence spoken aloud, and the whole course works offline.</p>
+      <div class="stores reveal" id="get">
+        <a class="store" data-store="ios" href="https://apps.apple.com/app/id6815395807">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.8-1.7 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.3-3.9zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+        <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.naveto.germangrammar&referrer=utm_source%3Dnaveto_site%26utm_medium%3Dhome">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.7 2.7-11.4 6.5 8.7-9.2zm3.8-3.8 3 1.7c.9.5.9 1.4 0 1.9l-3 1.7-3-3 3-2.3zM5.7 1.9l11.4 6.5-2.7 2.7L5.7 1.9z"/></svg>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
       </div>
+      <p class="fine reveal">10 explanation languages · 10 exam-format practice papers · no account needed</p>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <img src="/img/ei.png" alt="" width="300" height="300">
-      <img src="/img/drachin.png" alt="" width="300" height="300">
-      <img src="/img/oma.png" alt="" width="300" height="300">
+
+    <div class="stage" aria-hidden="true">
+      <img class="cast-float f1" src="/img/drachin.png" alt="" width="150" height="150">
+      <img class="cast-float f2" src="/img/oma.png" alt="" width="150" height="150">
+      <img class="cast-float f3" src="/img/ei.png" alt="" width="150" height="150">
+      <div class="phone">
+        <div class="notch"></div>
+        <div class="screen" id="screen">
+          <div class="p-top"><span>A1 · Accusative</span><span class="p-bar"><i></i></span></div>
+          <div class="p-speaker"><img src="/img/lehrer.png" alt=""><div><b>der Lehrer</b><span>addressed as Sie</span></div></div>
+          <div class="p-sentence">Ich trinke <span class="p-gap"><span class="p-fill" id="fill"></span></span> Kaffee.</div>
+          <div class="p-gloss">I don't drink coffee.</div>
+          <div class="p-opts">
+            <div class="p-opt" data-o="keinen">keinen</div>
+            <div class="p-opt" data-o="kein">kein</div>
+            <div class="p-opt">keine</div>
+            <div class="p-opt">keinem</div>
+          </div>
+          <div class="finger" id="finger"></div>
+          <div class="p-sheet" id="sheet">
+            <div class="p-verdict">Not quite: <span class="akk">keinen</span></div>
+            <div class="p-en">kein is the nominative masculine. Kaffee is what you drink, the object of trinken, so it is accusative: keinen.</div>
+            <div class="p-l1"><span class="p-l1name" id="p-l1name"></span><span id="p-l1text"></span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section aria-label="What is inside">
+<section aria-label="What is inside" class="band">
   <div class="wrap">
     <div class="stats">
-      <div class="stat"><b>145</b><span>grammar lessons, A1 to C2</span></div>
-      <div class="stat"><b>1,767</b><span>drill items</span></div>
-      <div class="stat"><b>4,585</b><span>words, each with a sentence</span></div>
-      <div class="stat"><b>10</b><span>exam-format practice papers</span></div>
-      <div class="stat"><b>10</b><span>explanation languages</span></div>
+      <div class="stat reveal"><b data-count>145</b><span>grammar lessons, A1 to C2</span></div>
+      <div class="stat reveal"><b data-count>1,767</b><span>drill items</span></div>
+      <div class="stat reveal"><b data-count>4,585</b><span>words, each with a sentence</span></div>
+      <div class="stat reveal"><b data-count>10</b><span>exam-format practice papers</span></div>
+      <div class="stat reveal"><b data-count>10</b><span>explanation languages</span></div>
     </div>
   </div>
 </section>
 
 <section id="why">
   <div class="wrap demo">
-    <div>
+    <div class="reveal">
       <span class="label">A wrong answer, from a real lesson</span>
       <h2 style="margin:8px 0 14px">It tells you why, not just that.</h2>
       <p class="muted">A wrong answer does not just turn red. Naveto names the mistake
@@ -74,7 +107,7 @@
       Try it:</p>
       <div class="chips" role="group" aria-label="Explanation language" id="chips"></div>
     </div>
-    <div class="card" aria-live="polite">
+    <div class="card reveal" aria-live="polite">
       <div class="speaker">
         <img src="/img/lehrer.png" alt="">
         <div><b>der Lehrer</b><br><span class="label">addressed as Sie</span></div>
@@ -98,26 +131,26 @@
 
 <section>
   <div class="wrap">
-    <h2>Built for people moving to Germany, or already there.</h2>
+    <h2 class="reveal">Built for people moving to Germany, or already there.</h2>
     <div class="grid4">
-      <div class="feature">
+      <div class="feature reveal">
         <h3><span class="dot" style="background:var(--akk)"></span>Grammar, not phrases</h3>
         <p>Anyone can memorise a phrase. Each lesson takes one piece of grammar, the
         accusative, verb position, adjective endings, and moves you from noticing it
         to producing it alone.</p>
       </div>
-      <div class="feature">
+      <div class="feature reveal">
         <h3><span class="dot" style="background:var(--dat)"></span>Your mistakes, fixed</h3>
         <p>Every mistake is kept in your journal and comes back days apart. It counts
         as fixed after four right answers, not after replaying the lesson.</p>
       </div>
-      <div class="feature">
+      <div class="feature reveal">
         <h3><span class="dot" style="background:var(--nom)"></span>The exam, in its shape</h3>
         <p>Ten practice papers in the format of the real exams,
         parts numbered as they will be, scored part by part, the listening played
         once when the exam plays it once.</p>
       </div>
-      <div class="feature">
+      <div class="feature reveal">
         <h3><span class="dot" style="background:var(--gen)"></span>Spoken, and offline</h3>
         <p>Every German sentence is recorded in six voices, so each character sounds
         like themselves. The whole course, audio included, is inside the app.</p>
@@ -128,49 +161,64 @@
 
 <section>
   <div class="wrap">
-    <h2>A cast, because who is speaking matters.</h2>
-    <p class="lede" style="margin-top:12px">German says du to family and friends and Sie to a
+    <h2 class="reveal">A cast, because who is speaking matters.</h2>
+    <p class="lede reveal" style="margin-top:12px">German says du to family and friends and Sie to a
     teacher or a stranger. The characters make that visible: you answer the grandmother
     differently from the egg. Get it right and they react; get four in a row and there
     is <span class="flame">fire</span>.</p>
     <div class="cast">
-      <div class="member"><img src="/img/naveto.png" alt="" width="150" height="150"><b>Naveto</b><span>the narrator</span><br><em>du</em></div>
-      <div class="member"><img src="/img/ei.png" alt="" width="150" height="150"><b>das Drachenei</b><span>the dragon egg</span><br><em>du</em></div>
-      <div class="member"><img src="/img/drachin.png" alt="" width="150" height="150"><b>die Drachin</b><span>the mother dragon</span><br><em>du</em></div>
-      <div class="member"><img src="/img/drache.png" alt="" width="150" height="150"><b>der Drache</b><span>the dragon</span><br><em>du</em></div>
-      <div class="member"><img src="/img/oma.png" alt="" width="150" height="150"><b>die Großmutter</b><span>the grandmother</span><br><em>Sie</em></div>
-      <div class="member"><img src="/img/lehrer.png" alt="" width="150" height="150"><b>der Lehrer</b><span>the teacher</span><br><em>Sie</em></div>
+      <div class="member reveal"><img src="/img/naveto.png" alt="" width="150" height="150"><b>Naveto</b><span>the narrator</span><br><em>du</em></div>
+      <div class="member reveal"><img src="/img/ei.png" alt="" width="150" height="150"><b>das Drachenei</b><span>the dragon egg</span><br><em>du</em></div>
+      <div class="member reveal"><img src="/img/drachin.png" alt="" width="150" height="150"><b>die Drachin</b><span>the mother dragon</span><br><em>du</em></div>
+      <div class="member reveal"><img src="/img/drache.png" alt="" width="150" height="150"><b>der Drache</b><span>the dragon</span><br><em>du</em></div>
+      <div class="member reveal"><img src="/img/oma.png" alt="" width="150" height="150"><b>die Großmutter</b><span>the grandmother</span><br><em>Sie</em></div>
+      <div class="member reveal"><img src="/img/lehrer.png" alt="" width="150" height="150"><b>der Lehrer</b><span>the teacher</span><br><em>Sie</em></div>
     </div>
   </div>
 </section>
 
 <section id="languages">
   <div class="wrap">
-    <h2>Explained in ten languages.</h2>
-    <p class="lede" style="margin-top:12px">From A1 to B1 every lesson has a note written for
+    <h2 class="reveal">Explained in ten languages.</h2>
+    <p class="lede reveal" style="margin-top:12px">From A1 to B1 every lesson has a note written for
     speakers of your language: what works the same, and what will trip you up. From B2
     up, English carries you. The interface, the lessons and every word's meaning are
     translated too.</p>
     <div class="langs" id="langs"></div>
-    <p class="muted" style="margin-top:20px">Marathi, Telugu, Malayalam, Bengali and Kannada
+    <p class="muted reveal" style="margin-top:20px">Marathi, Telugu, Malayalam, Bengali and Kannada
     are new. If a sentence reads wrongly, the Report button under every answer sends it
     straight to us. Coming next: Vietnamese and Turkish.</p>
   </div>
 </section>
 
-<section>
+<section class="final">
   <div class="wrap narrow">
-    <h2>Free while Naveto is new.</h2>
-    <p class="lede" style="margin-top:12px">Every level, every lesson and every practice paper.
+    <img class="final-face" src="/img/drachin.png" alt="" width="120" height="120">
+    <h2 class="reveal">Free while Naveto is new.</h2>
+    <p class="lede reveal" style="margin:12px auto 0">Every level, every lesson and every practice paper.
     No ads. You can use all of it without an account; a profile is optional, and only
     there so your progress can follow you to a new phone.</p>
-    <div class="cta">
-      <a class="btn" href="/join/">Get Naveto</a>
-      <a class="btn ghost" href="/feedback/">Send feedback</a>
+    <div class="stores center reveal">
+      <a class="store" data-store="ios" href="https://apps.apple.com/app/id6815395807">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.8-1.7 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.3-3.9zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+        <span><small>Download on the</small>App Store</span>
+      </a>
+      <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.naveto.germangrammar&referrer=utm_source%3Dnaveto_site%26utm_medium%3Dhome">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.7 2.7-11.4 6.5 8.7-9.2zm3.8-3.8 3 1.7c.9.5.9 1.4 0 1.9l-3 1.7-3-3 3-2.3zM5.7 1.9l11.4 6.5-2.7 2.7L5.7 1.9z"/></svg>
+        <span><small>Get it on</small>Google Play</span>
+      </a>
     </div>
+    <p class="fine reveal"><a href="/feedback/">Send feedback</a></p>
   </div>
 </section>
 </main>
+
+<!-- On a phone, once the hero has scrolled away: one tap to the right store. -->
+<div class="dock" id="dock" aria-hidden="true">
+  <img src="/img/naveto.png" alt="">
+  <div><b>Naveto</b><span>German grammar in your language · Free</span></div>
+  <a class="dock-btn" data-get href="#get" tabindex="-1">Install</a>
+</div>
 
 <footer class="foot">
   <div class="wrap">
@@ -186,8 +234,23 @@
 </footer>
 
 <script>
+(function () {
   // Real strings from the app's tables (src/content/l10n), put in by build_site.py.
   var L = [{"id": "en", "label": "English", "sub": "English", "explanation": "kein is the nominative masculine. Kaffee is what you drink, the object of trinken, so it is accusative: keinen."}, {"id": "hi", "label": "हिन्दी", "sub": "Hindi", "explanation": "kein पुल्लिंग नोमिनाटीफ़ है। Kaffee वह चीज़ है जो आप पीते हैं, यानी trinken का कर्म, इसलिए यह अकुज़ाटीफ़ है: keinen।"}, {"id": "hi-Latn", "label": "Hinglish", "sub": "Hinglish", "explanation": "kein Nominativ masculine hai. Kaffee voh cheez hai jo aap peete ho, yaani trinken ka object, isliye yeh Akkusativ hai: keinen."}, {"id": "ta", "label": "தமிழ்", "sub": "Tamil", "explanation": "kein நோமினாட்டீஃப் ஆண்பால். Kaffee நீங்கள் குடிப்பது, அதாவது trinken-இன் செயப்படுபொருள், எனவே அது அக்குஸாட்டீஃப்: keinen."}, {"id": "gu", "label": "ગુજરાતી", "sub": "Gujarati", "explanation": "kein નોમિનાટીફ પુલ્લિંગ છે. Kaffee એ છે જે તમે પીઓ છો, એટલે કે trinken નું કર્મ, તેથી તે અકુઝાટીફ છે: keinen."}, {"id": "mr", "label": "मराठी", "sub": "Marathi", "explanation": "kein हे नोमिनाटीफ पुल्लिंग रूप आहे. Kaffee म्हणजे तुम्ही जे पिता ते, म्हणजे trinken चे कर्म, म्हणून ते अकुझाटीफ आहे: keinen."}, {"id": "te", "label": "తెలుగు", "sub": "Telugu", "explanation": "kein నోమినాటీఫ్ పుంలింగం. Kaffee మీరు తాగేది, అంటే trinken కి కర్మ, కాబట్టి అది అకుజాటీఫ్: keinen."}, {"id": "ml", "label": "മലയാളം", "sub": "Malayalam", "explanation": "kein നോമിനാറ്റീഫ് പുല്ലിംഗമാണ്. Kaffee നിങ്ങൾ കുടിക്കുന്ന വസ്തുവാണ്, trinken എന്ന ക്രിയയുടെ കർമ്മം; അതുകൊണ്ട് അത് അക്കുസാറ്റീഫ് ആണ്: keinen."}, {"id": "bn", "label": "বাংলা", "sub": "Bengali", "explanation": "kein হলো নোমিনাটীফ পুংলিঙ্গ। Kaffee হলো যা আপনি পান করেন, অর্থাৎ trinken-এর কর্ম, তাই এটা আকুজাটীফ: keinen।"}, {"id": "kn", "label": "ಕನ್ನಡ", "sub": "Kannada", "explanation": "kein ಎಂಬುದು ನೋಮಿನಾಟೀಫ್ ಪುಲ್ಲಿಂಗ. Kaffee ನೀವು ಕುಡಿಯುವ ವಸ್ತು, trinken ನ ಕರ್ಮ, ಹಾಗಾಗಿ ಅದು ಅಕುಜಾಟೀಫ್: keinen."}];
+  var STORES = {ios: 'https://apps.apple.com/app/id6815395807', android: 'https://play.google.com/store/apps/details?id=com.naveto.germangrammar&referrer=utm_source%3Dnaveto_site%26utm_medium%3Dhome'};
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- the right store for this phone ---------- */
+  var ua = navigator.userAgent || '';
+  var os = /android/i.test(ua) ? 'android'
+         : (/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document)) ? 'ios'
+         : null;
+  if (os) {
+    document.documentElement.classList.add('os-' + os);
+    document.querySelectorAll('[data-get]').forEach(function (a) { a.href = STORES[os]; });
+  }
+
+  /* ---------- the demo card further down (tap a language) ---------- */
   var chips = document.getElementById('chips'), langs = document.getElementById('langs');
   function show(id) {
     var l = L.find(function (x) { return x.id === id; });
@@ -199,20 +262,103 @@
       c.setAttribute('aria-pressed', String(c.dataset.id === id));
     });
   }
-  L.forEach(function (l) {
+  L.forEach(function (l, i) {
     var b = document.createElement('button');
     b.className = 'chip'; b.type = 'button'; b.dataset.id = l.id; b.lang = l.id;
     b.textContent = l.label;
     b.addEventListener('click', function () { show(l.id); });
     chips.appendChild(b);
     var d = document.createElement('div');
-    d.className = 'lang';
+    d.className = 'lang reveal';
+    d.style.transitionDelay = (i * 40) + 'ms';
     d.innerHTML = '<b></b><span></span>';
     d.firstChild.textContent = l.label; d.firstChild.lang = l.id;
     d.lastChild.textContent = l.sub;
     langs.appendChild(d);
   });
   show('mr');
+
+  /* ---------- the phone in the hero: a wrong answer, explained, language after language ---------- */
+  var others = L.filter(function (l) { return l.id !== 'en' && l.explanation; });
+  var screen = document.getElementById('screen');
+  var fill = document.getElementById('fill');
+  var finger = document.getElementById('finger');
+  var name = document.getElementById('p-l1name'), text = document.getElementById('p-l1text');
+  var swap = document.getElementById('swap');
+  var turn = 0;
+  function setLang(l) {
+    name.textContent = l.label; text.textContent = l.explanation; text.lang = l.id;
+  }
+  function finalState() {
+    setLang(others.find(function (l) { return l.id === 'hi'; }) || others[0]);
+    fill.textContent = 'kein';
+    screen.className = 'screen s-tap s-judged s-sheet';
+  }
+  function cycle() {
+    var l = others[turn % others.length];
+    turn++;
+    setLang(l);
+    if (swap) {
+      swap.classList.remove('in'); void swap.offsetWidth;
+      swap.textContent = l.label; swap.lang = l.id; swap.classList.add('in');
+    }
+    screen.className = 'screen';
+    fill.textContent = '';
+    setTimeout(function () {
+      // Aim at the real button, wherever the layout put it.
+      var b = screen.querySelector('[data-o="kein"]');
+      finger.style.left = (b.offsetLeft + b.offsetWidth / 2 - 17) + 'px';
+      finger.style.top = (b.offsetTop + b.offsetHeight / 2 - 17) + 'px';
+      screen.className = 'screen s-aim';
+    }, 500);
+    setTimeout(function () { screen.className = 'screen s-aim s-tap'; fill.textContent = 'kein'; }, 1300);
+    setTimeout(function () { screen.className = 'screen s-tap s-judged'; }, 1800);
+    setTimeout(function () { screen.className = 'screen s-tap s-judged s-sheet'; }, 2400);
+    setTimeout(cycle, 7200);
+  }
+  if (calm || !others.length) { finalState(); } else { cycle(); }
+
+  /* ---------- reveal on scroll, count the numbers up ---------- */
+  function countUp(el) {
+    var target = parseInt(el.textContent.replace(/[^0-9]/g, ''), 10);
+    if (!target || calm) { return; }
+    var fmt = function (n) { return n.toLocaleString('en-US'); };
+    var t0 = null, dur = 1100;
+    function step(t) {
+      if (!t0) { t0 = t; }
+      var p = Math.min(1, (t - t0) / dur);
+      el.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) { requestAnimationFrame(step); }
+    }
+    requestAnimationFrame(step);
+  }
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || calm) {
+    items.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) { return; }
+        e.target.classList.add('in');
+        var n = e.target.querySelector('[data-count]');
+        if (n) { countUp(n); }
+        io.unobserve(e.target);
+      });
+    }, {rootMargin: '0px 0px -8% 0px', threshold: 0.12});
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- the install dock, once the hero buttons are off screen ---------- */
+  var dock = document.getElementById('dock'), get = document.getElementById('get');
+  if (os && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      var away = !entries[0].isIntersecting && entries[0].boundingClientRect.top < 0;
+      dock.classList.toggle('up', away);
+      dock.setAttribute('aria-hidden', String(!away));
+      dock.querySelector('a').tabIndex = away ? 0 : -1;
+    }).observe(get);
+  }
+})();
 </script>
 </body>
 </html>
