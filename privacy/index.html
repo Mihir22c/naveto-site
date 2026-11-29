@@ -22,7 +22,7 @@
 <main class="doc"><div class="wrap narrow">
 
 <h1>Privacy Policy for Naveto</h1>
-<p class="sub">Last updated: 27 November 2026</p>
+<p class="sub">Last updated: 29 November 2026</p>
 
 <p>Naveto is an app for learning German, published by an individual developer.
 This policy explains exactly what the app does with information, in plain
@@ -253,12 +253,22 @@ itself, not only by the app.</p>
 </ul>
 
 <h2>Notifications</h2>
-<p>If you switch study reminders on, Naveto schedules them on your device. The
-app also registers with <strong>Firebase Cloud Messaging</strong>, a Google
-service, which issues a token identifying this installation so a notification
-could be delivered to it. Notifications are off until you turn them on, and
-Android asks your permission at that moment rather than at launch. You can
-turn them off again at any time in the app or in your phone's settings.</p>
+<p>If you switch study reminders on, Naveto schedules them on your device.
+Notifications are off until you turn them on, and your phone asks your
+permission at that moment rather than at launch. You can turn them off again
+at any time in the app or in your phone's settings.</p>
+<p>While reminders are on and notifications are allowed, Naveto can also
+receive an occasional message from the developer, such as new lessons or a
+fixed problem: at most once a week. For this the app sends the developer's
+server (Supabase, Frankfurt, EU) a <strong>notification token</strong>: a
+code your phone's operating system issues so a message can be delivered to
+this installation (<strong>Firebase Cloud Messaging</strong>, a Google
+service, on Android; <strong>Apple Push Notification service</strong> on
+iPhone). With it go the platform and the app's language, so the message
+arrives in your language. The token is not linked to your account, your
+progress or anything else about you. Turning reminders off deletes it from
+the server at once; a token not seen for 120 days is deleted
+automatically.</p>
 
 <h2>What Naveto does not do</h2>
 <ul>
@@ -288,7 +298,7 @@ turn them off again at any time in the app or in your phone's settings.</p>
     <tr><td>Speech, while the mic button is held</td><td>Android's speech recogniser, usually Google's; on iPhone, Apple's (on the phone where it can)</td><td>To turn what you said into text and check it</td></tr>
     <tr><td>Crash and error diagnostics, device model, the last screens opened</td><td>Sentry, Frankfurt (EU), for the developer</td><td>To find and fix crashes</td></tr>
     <tr><td>Only with your yes: a random number, the days you open the app, which reminders you opened, platform, app language</td><td>Supabase, Frankfurt (EU), for the developer; 13 months</td><td>To see whether reminders help and learners come back</td></tr>
-    <tr><td>Notification token</td><td>Firebase Cloud Messaging (Google)</td><td>To be able to deliver a reminder</td></tr>
+    <tr><td>Notification token, platform and app language, while reminders are on</td><td>Supabase, Frankfurt (EU), for the developer; Firebase Cloud Messaging (Google) or Apple Push Notification service to deliver; deleted when reminders go off, or after 120 days unseen</td><td>To deliver an occasional message, at most once a week</td></tr>
     <tr><td>Email, name, user ID and a copy of your progress, only if you create a profile</td><td>Supabase, Frankfurt (EU), for the developer</td><td>To give you your progress on another phone</td></tr>
     <tr><td>Screenshots or recordings you add to a report or to website feedback</td><td>Supabase, Frankfurt (EU), for the developer</td><td>To see the problem; deleted after 90 days</td></tr>
     <tr><td>A report you send, with its context</td><td>Supabase, Frankfurt (EU), for the developer</td><td>To find and fix the problem, and answer you</td></tr>
