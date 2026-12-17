@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Naveto: get the app</title>
+<link rel="stylesheet" href="/site.css">
+<script>
+(function () {
+  var play = "https://play.google.com/store/apps/details?id=com.naveto.germangrammar&referrer=utm_source%3Doutreach%26utm_campaign%3Dmumbaikar";
+  var ios = "https://apps.apple.com/app/id6815395807";
+  var ua = navigator.userAgent || "";
+  var ipadOs = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  if (/android/i.test(ua)) { location.replace(play); }
+  else if (/iPhone|iPad|iPod/i.test(ua) || ipadOs) { location.replace(ios); }
+})();
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/naveto.png" alt="">Naveto</a>
+</div></header>
+<main class="doc"><div class="wrap narrow">
+<h1>Get Naveto</h1>
+<p class="lede">German grammar from A1 to B1, every mistake explained in your own language.</p>
+<div class="cta">
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.naveto.germangrammar&referrer=utm_source%3Doutreach%26utm_campaign%3Dmumbaikar">Get it on Google Play</a>
+  <a class="btn" href="https://apps.apple.com/app/id6815395807">Download on the App Store</a>
+</div>
+<p class="muted">On a computer? Open this link on your phone, or search "Naveto" in your app store.</p>
+</div></main>
+</body>
+</html>
