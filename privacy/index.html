@@ -46,6 +46,7 @@ app alone. This includes:</p>
   <li>Which lessons you have completed and your review schedule</li>
   <li>Which grammar mistakes you have made, so the app can bring them back</li>
   <li>Your settings: explanation language, sound, reminders, theme</li>
+  <li>Which help cards and tips you have already seen</li>
   <li>Which days you studied, for your weekly target</li>
 </ul>
 <p>Uninstalling the app deletes all of it from your device.</p>
@@ -268,6 +269,25 @@ budget. It is kept for 12 months and deleted with your account. Legal basis:
 your request (Art. 6(1)(b) GDPR) and the developer's interest in improving the
 word list (Art. 6(1)(f)).</p>
 
+<h3 id="ask">13. Questions to "Ask Naveto", only when you send one</h3>
+<p>The help cards and tips in the app are decided on your phone, from your own
+progress; nothing is sent for them. Only when you type a question in
+<strong>Ask Naveto</strong> and tap send, the app sends the question, your
+explanation language and the name of the screen you asked from to the
+developer's server in Frankfurt, under your user ID (or an anonymous guest ID,
+as in section 7).</p>
+<p>The server passes the question and your explanation language to
+<strong>Anthropic</strong> (Anthropic, PBC, United States), whose Claude model
+answers from a description of how the app works. Under its commercial terms
+Anthropic does not use this to train its models. Please do not put personal
+details in a question; it is not needed.</p>
+<p>The server keeps the question, the answer, your explanation language, the
+screen, the time and an estimate of the cost, so that the developer can see
+what confuses learners and fix the app, and to apply the daily limit and the
+monthly budget. It is kept for 12 months and deleted with your account. Legal
+basis: your request (Art. 6(1)(b) GDPR) and the developer's interest in making
+the app easier to use (Art. 6(1)(f)).</p>
+
 <h2>Where the data is kept</h2>
 <p>Profiles, synced progress, reports and website feedback are stored with
 <strong>Supabase</strong> (Supabase, Inc.), in its data centre in
@@ -290,6 +310,8 @@ itself, not only by the app.</p>
       the answer, and deleted with it. Reports from a guest with no profile are
       deleted after 24 months.</li>
   <li><strong>Words you asked for (section 12):</strong> 12 months, and
+      deleted with your account.</li>
+  <li><strong>Questions to Ask Naveto (section 13):</strong> 12 months, and
       deleted with your account.</li>
   <li><strong>Feedback from this website:</strong> 12 months, then deleted
       automatically. To have it deleted sooner, email the address under
@@ -360,6 +382,7 @@ automatically.</p>
     <tr><td>The text of a talk with the AI partner, only while you talk</td><td>The developer's server (Frankfurt), Anthropic (US) and Google Cloud Text-to-Speech; not stored by Naveto</td><td>To give Lena's answers, hints and corrections</td></tr>
     <tr><td>One row per partner talk: user ID, task, time, number of turns and hints, estimated cost</td><td>Supabase, Frankfurt (EU), for the developer</td><td>To apply the weekly limit and the monthly budget</td></tr>
     <tr><td>Only when you tap "Ask us to add it" or "Make it now with AI": the word you typed, your explanation language, user ID, time; for an AI word also the draft and its estimated cost</td><td>Supabase, Frankfurt (EU), for the developer; for an AI word, also Anthropic (US)</td><td>To add missing words to the app, and to make the word you asked for</td></tr>
+    <tr><td>Only when you send a question to Ask Naveto: the question, the answer, your explanation language, the screen, user ID, time, estimated cost</td><td>Supabase, Frankfurt (EU), for the developer; the question also to Anthropic (US)</td><td>To answer it, and to see what confuses learners</td></tr>
   </tbody>
 </table>
 
