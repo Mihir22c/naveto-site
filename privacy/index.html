@@ -22,7 +22,7 @@
 <main class="doc"><div class="wrap narrow">
 
 <h1>Privacy Policy for Naveto</h1>
-<p class="sub">Last updated: 1 December 2026</p>
+<p class="sub">Last updated: 22 December 2026</p>
 
 <p>Naveto is an app for learning German, published by an individual developer.
 This policy explains exactly what the app does with information, in plain
@@ -241,6 +241,26 @@ learner is likely to forget). It is kept for 24 months. Switching it off
 deletes everything sent from your phone, and a later yes starts with a new
 random number. Legal basis: your consent (Art. 6(1)(a) GDPR).</p>
 
+<h3 id="words">12. Words you ask for, only when you tap a button</h3>
+<p>Searching the Words tab happens on your phone; nothing you type there is
+sent. Only when a search finds nothing and you tap <strong>"Ask us to add
+it"</strong> or <strong>"Make it now with AI"</strong>, the app sends the word
+you typed and your explanation language to the developer's server in Frankfurt,
+under your user ID (if you have no profile, the app first makes an anonymous
+guest ID, as it does for reports in section 7).</p>
+<p>For "Make it now with AI", the server passes the word and your explanation
+language to <strong>Anthropic</strong> (Anthropic, PBC, United States), whose
+Claude model writes a draft entry: the article, plural, meaning and an example
+sentence. Under its commercial terms Anthropic does not use this to train its
+models. The draft is saved on your phone, marked "AI-made, not checked yet",
+and is not part of your reviews.</p>
+<p>The server keeps the word, your explanation language, the time, the draft
+and an estimate of its cost, so that the developer can check requested words
+and add the right ones to the app, and to apply the daily limit and the monthly
+budget. It is kept for 12 months and deleted with your account. Legal basis:
+your request (Art. 6(1)(b) GDPR) and the developer's interest in improving the
+word list (Art. 6(1)(f)).</p>
+
 <h2>Where the data is kept</h2>
 <p>Profiles, synced progress, reports and website feedback are stored with
 <strong>Supabase</strong> (Supabase, Inc.), in its data centre in
@@ -262,6 +282,8 @@ itself, not only by the app.</p>
   <li><strong>Reports:</strong> while your account exists, so that you can see
       the answer, and deleted with it. Reports from a guest with no profile are
       deleted after 24 months.</li>
+  <li><strong>Words you asked for (section 12):</strong> 12 months, and
+      deleted with your account.</li>
   <li><strong>Feedback from this website:</strong> 12 months, then deleted
       automatically. To have it deleted sooner, email the address under
       Contact, saying roughly when you sent it and what it said.</li>
@@ -330,6 +352,7 @@ automatically.</p>
     <tr><td>Feedback from this website, with a name, email, language or phone model only if you give them</td><td>Supabase, Frankfurt (EU), for the developer</td><td>To improve Naveto, and answer you if you asked</td></tr>
     <tr><td>The text of a talk with the AI partner, only while you talk</td><td>The developer's server (Frankfurt), Anthropic (US) and Google Cloud Text-to-Speech; not stored by Naveto</td><td>To give Lena's answers, hints and corrections</td></tr>
     <tr><td>One row per partner talk: user ID, task, time, number of turns and hints, estimated cost</td><td>Supabase, Frankfurt (EU), for the developer</td><td>To apply the weekly limit and the monthly budget</td></tr>
+    <tr><td>Only when you tap "Ask us to add it" or "Make it now with AI": the word you typed, your explanation language, user ID, time; for an AI word also the draft and its estimated cost</td><td>Supabase, Frankfurt (EU), for the developer; for an AI word, also Anthropic (US)</td><td>To add missing words to the app, and to make the word you asked for</td></tr>
   </tbody>
 </table>
 
